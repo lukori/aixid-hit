@@ -2,6 +2,8 @@
 
 Started on 15.12.26 as a copy of the Haifa talk ("הרצאת AI חיפה", tag `checkpoint-lecture-final`). The two are separate: a change here does not touch that talk or its site. Everything below describes the starting point.
 
+Changes since the copy: the date on the slides is 16.12.26 (was 3.11.26).
+
 A 15-minute talk by Luka Or (Haifa, 3.11.26), converted from `Luka or_AIxID_e.pptx` to one HTML page. Slide 10 (the sketch sheet) was added after the pencil, slides 14-15 (photos) after Level 1, and slide 22 of the pptx was split in two. Slide 17 is new, rebuilt from page 2 of the guidelines PDF. Slides 10-12 of the pptx are 11-13 here, slide 13 of the pptx is 16, and from slide 14 of the pptx to 21, numbers here are 4 higher. The rest runs: 26 Building Our Own Tools for Design (first half of pptx 22), 27 pptx 26, 28 pptx 27, 29 Social Project Based Learning (second half of pptx 22), 30 pptx 23, 31 pptx 24, 32 pptx 25, 33 pptx 28, 34 pptx 29.
 
 Open `index.html` in Chrome (works offline), press **F** for full screen.
